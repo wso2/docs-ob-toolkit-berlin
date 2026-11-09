@@ -1,0 +1,8 @@
+# NextGenPSD2 Reference Toolkit: 1.0.0.
+# Written by tools/rebuild/edition-folders.mjs (Edition layout: folders).
+schemaVersion: 1
+docSpace: nextgenpsd2-reference-toolkit
+id: 1.0.0
+name: NextGenPSD2 Reference Toolkit 1.0.0
+variables:
+  productName: NextGenPSD2 Reference Toolkit

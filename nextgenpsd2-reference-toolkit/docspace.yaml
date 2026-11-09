@@ -1,0 +1,25 @@
+# Doc space manifest of NextGenPSD2 Reference Toolkit (schemas/docspace.schema.json in the Platform),
+# from the approved model (.scratch/open-banking-model/map.md).
+schemaVersion: 1
+slug: nextgenpsd2-reference-toolkit
+# Model decision 3: named as its live site names it (NextGenPSD2 Reference Toolkit Documentation), by its current name, not its repo or host (user).
+displayName: NextGenPSD2 Reference Toolkit
+# Its repo and host still say Berlin.
+formerNames:
+  - Open Banking Berlin Toolkit
+  - Berlin Toolkit
+# Model decision 6: no products-menu entry; listed in the Solutions section's menu.
+home: solutions
+# Model decision 11: a placeholder team, still to be created.
+owners:
+  team: open-banking-docs
+repo: hevayo/docs-ob-toolkit-berlin
+editLinks: true
+issues:
+  repo: wso2/docs-ob-toolkit-berlin
+# Model decisions 4 and 5: one Self-hosted Edition, on the main line
+# (docs-v2/main behind the Site branch's branchPrefix docs-v2/).
+model: versions-only
+editions:
+  - id: 1.0.0
+    status: live
