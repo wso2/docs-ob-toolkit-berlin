@@ -1,5 +1,4 @@
-# Doc space manifest of NextGenPSD2 Reference Toolkit (schemas/docspace.schema.json in the Platform),
-# from the approved model (.scratch/open-banking-model/map.md).
+# Doc space manifest of NextGenPSD2 Reference Toolkit (schemas/docspace.schema.json in the Platform).
 schemaVersion: 1
 slug: nextgenpsd2-reference-toolkit
 # Model decision 3: named as its live site names it (NextGenPSD2 Reference Toolkit Documentation), by its current name, not its repo or host (user).
@@ -13,7 +12,7 @@ home: solutions
 # Model decision 11: a placeholder team, still to be created.
 owners:
   team: open-banking-docs
-repo: hevayo/docs-ob-toolkit-berlin
+repo: wso2/docs-ob-toolkit-berlin
 editLinks: true
 issues:
   repo: wso2/docs-ob-toolkit-berlin
